@@ -77,6 +77,8 @@
 - Reduced manual Excel reporting effort by approximately 25 hours per week through automated, interactive Power BI reporting.
 - Enabled management to investigate sales conversion, rental arrears, property void periods, marketing effectiveness and property pricing.
 - Used SQL for data extraction and analysis; applied Python, statistical analysis and machine learning to investigate business challenges and predictive opportunities.
+- Developed house-price prediction approaches using time-series analysis and neural networks; explored machine-learning approaches to factors associated with employee performance.
+- Coordinated analytical tasks, communicated project progress, supported delivery from problem definition to proposed solutions, and shared technical knowledge with colleagues.
 
    
 ## EDUCATION
