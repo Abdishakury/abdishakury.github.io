@@ -82,8 +82,8 @@
 
    
 ## EDUCATION
-- MSc Software Engineering, *Kingston University*, Oct 2022
-- BSc Software Engineering, *London Metropolitan University*, Jul 2021
+- MSc Software Engineering, *Kingston University*, Jul 2024
+- BSc Software Engineering, *London Metropolitan University*, Aug 2019
 - Microsoft Certified Software Developer, *Microsoft UK – Certificate*, Feb 2014
 - Exploratory Data Analysis in Excel, *LinkedIn Learning – Certificate*, 2018
 - Exploratory Data Analysis in SQL, *Datacamp – Certificate*, 2019
