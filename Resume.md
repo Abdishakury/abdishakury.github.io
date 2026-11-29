@@ -69,11 +69,14 @@
   
 #### Data Scientist/Data Analyst (Volunteer), *MSI Homes Group, Bristol, UK*
 ###### OCT 2019 – NOV 2021 
-- To predict house prices using time series analysis and neural networks.
-- Identify factors that predict which employees will have the best performance and which will benefit from a change in their job position using machine learning.
-- Designed the information architecture and model of an organization's assets.
-- Coordinated with the stakeholders on project progress.
-- Involved in the continuous enhancements and finding the best solution.
+- Developed and implemented interactive Power BI dashboards using organisational data, providing a director, branch managers and employees with accessible, decision-ready business intelligence.
+- Integrated data from agency CRM systems, property management platforms, accounting spreadsheets and relevant external property datasets.
+- Used Power Query to extract, clean, transform and standardise data; developed data models and relationships across properties, transactions and reporting periods.
+- Designed DAX calculations and KPIs covering sales and lettings pipelines, conversion rates, days on market, commission, rental yields, occupancy, void periods, rent arrears and marketing performance.
+- Built interactive dashboards with filters for branches, postcodes, property types, negotiators and reporting periods; enhanced usability in response to stakeholder needs.
+- Reduced manual Excel reporting effort by approximately 25 hours per week through automated, interactive Power BI reporting.
+- Enabled management to investigate sales conversion, rental arrears, property void periods, marketing effectiveness and property pricing.
+- Used SQL for data extraction and analysis; applied Python, statistical analysis and machine learning to investigate business challenges and predictive opportunities.
 
    
 ## EDUCATION
